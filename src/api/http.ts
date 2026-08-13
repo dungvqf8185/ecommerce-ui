@@ -1,7 +1,7 @@
 import { sessionStore } from "../app/store";
 import type { ApiErrorEnvelope, AuthResponse } from "../shared/types/api.types";
 
-const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL ?? "http://localhost:4000/api/v1").replace(/\/$/, "");
+const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL ?? "/api/v1").replace(/\/$/, "");
 
 export type ApiRequestOptions = {
   method?: string;
