@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  color: #18181b;
+  background: #f8fafc;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
